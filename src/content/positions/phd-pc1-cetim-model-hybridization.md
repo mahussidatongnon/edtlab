@@ -1,12 +1,21 @@
 ---
 title: Model Hybridization in Digital Twins for Mechanical Engineering
 type: PhD
+pc: PC1
+location: Sophia Antipolis, France
+description: CETIM-funded PhD on hybrid modeling for digital twins of mechanical
+  equipment, combining model simulation and data science to enable predictive
+  maintenance, optimization and decision support on the CETIM JNEM
+  thermal-hydraulic loop.
+filled: true
+tags:
+  - hybrid-modeling
+  - adaptive-modeling
+  - mechanical-engineering
+  - CETIM
 researcher:
   name: Mahussi Datongnon
   email: mahussi-jeff-fidele.datongnon@inria.fr
-pc: PC1
-funding: external
-location: Sophia Antipolis, France
 supervisors:
   - name: Benoit Combemale
     org: Inria — DiverSE team
@@ -16,15 +25,9 @@ supervisors:
     org: CETIM
   - name: Hubert LEJEUNE
     org: CETIM
-startDate: 2025-10-01
+funding: external
+startDate: 2026-01-01
 researchStatus: ongoing
-filled: true
-description: CETIM-funded PhD on hybrid modeling for digital twins of mechanical equipment, combining model simulation and data science to enable predictive maintenance, optimization and decision support on the CETIM JNEM thermal-hydraulic loop.
-tags:
-  - hybrid-modeling
-  - adaptive-modeling
-  - mechanical-engineering
-  - CETIM
 ---
 
 ## Context
